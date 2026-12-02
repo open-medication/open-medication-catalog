@@ -1,67 +1,67 @@
 {
   "artifacts": {
     "ch-base": {
-      "latest": "2026.10",
-      "tag": "ch-base-2026.10",
-      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/ch-base-2026.10",
-      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-base-2026.10/ch-base-2026.10.zip",
-      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-base-2026.10/manifest.json"
+      "latest": "2026.11",
+      "tag": "ch-base-2026.11",
+      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/ch-base-2026.11",
+      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-base-2026.11/ch-base-2026.11.zip",
+      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-base-2026.11/manifest.json"
     },
     "ch-enriched": {
-      "latest": "2026.10",
-      "tag": "ch-enriched-2026.10",
-      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/ch-enriched-2026.10",
-      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-enriched-2026.10/ch-enriched-2026.10.zip",
-      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-enriched-2026.10/manifest.json"
+      "latest": "2026.11",
+      "tag": "ch-enriched-2026.11",
+      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/ch-enriched-2026.11",
+      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-enriched-2026.11/ch-enriched-2026.11.zip",
+      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-enriched-2026.11/manifest.json"
     },
     "ch-vet-base": {
-      "latest": "2026.10",
-      "tag": "ch-vet-base-2026.10",
-      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/ch-vet-base-2026.10",
-      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-vet-base-2026.10/ch-vet-base-2026.10.zip",
-      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-vet-base-2026.10/manifest.json"
+      "latest": "2026.11",
+      "tag": "ch-vet-base-2026.11",
+      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/ch-vet-base-2026.11",
+      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-vet-base-2026.11/ch-vet-base-2026.11.zip",
+      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-vet-base-2026.11/manifest.json"
     },
     "ch-vet-enriched": {
-      "latest": "2026.10",
-      "tag": "ch-vet-enriched-2026.10",
-      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/ch-vet-enriched-2026.10",
-      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-vet-enriched-2026.10/ch-vet-enriched-2026.10.zip",
-      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-vet-enriched-2026.10/manifest.json"
+      "latest": "2026.11",
+      "tag": "ch-vet-enriched-2026.11",
+      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/ch-vet-enriched-2026.11",
+      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-vet-enriched-2026.11/ch-vet-enriched-2026.11.zip",
+      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/ch-vet-enriched-2026.11/manifest.json"
     },
     "fr-base": {
-      "latest": "2026.11",
-      "tag": "fr-base-2026.11",
-      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/fr-base-2026.11",
-      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/fr-base-2026.11/fr-base-2026.11.zip",
-      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/fr-base-2026.11/manifest.json"
+      "latest": "2026.12",
+      "tag": "fr-base-2026.12",
+      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/fr-base-2026.12",
+      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/fr-base-2026.12/fr-base-2026.12.zip",
+      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/fr-base-2026.12/manifest.json"
     },
     "fr-enriched": {
-      "latest": "2026.11",
-      "tag": "fr-enriched-2026.11",
-      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/fr-enriched-2026.11",
-      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/fr-enriched-2026.11/fr-enriched-2026.11.zip",
-      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/fr-enriched-2026.11/manifest.json"
+      "latest": "2026.12",
+      "tag": "fr-enriched-2026.12",
+      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/fr-enriched-2026.12",
+      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/fr-enriched-2026.12/fr-enriched-2026.12.zip",
+      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/fr-enriched-2026.12/manifest.json"
     },
     "pl-base": {
-      "latest": "2026.11",
-      "tag": "pl-base-2026.11",
-      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/pl-base-2026.11",
-      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/pl-base-2026.11/pl-base-2026.11.zip",
-      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/pl-base-2026.11/manifest.json"
+      "latest": "2026.12",
+      "tag": "pl-base-2026.12",
+      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/pl-base-2026.12",
+      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/pl-base-2026.12/pl-base-2026.12.zip",
+      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/pl-base-2026.12/manifest.json"
     },
     "pl-vet-base": {
-      "latest": "2026.11",
-      "tag": "pl-vet-base-2026.11",
-      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/pl-vet-base-2026.11",
-      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/pl-vet-base-2026.11/pl-vet-base-2026.11.zip",
-      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/pl-vet-base-2026.11/manifest.json"
+      "latest": "2026.12",
+      "tag": "pl-vet-base-2026.12",
+      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/pl-vet-base-2026.12",
+      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/pl-vet-base-2026.12/pl-vet-base-2026.12.zip",
+      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/pl-vet-base-2026.12/manifest.json"
     },
     "us-base": {
-      "latest": "2026.11",
-      "tag": "us-base-2026.11",
-      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/us-base-2026.11",
-      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/us-base-2026.11/us-base-2026.11.zip",
-      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/us-base-2026.11/manifest.json"
+      "latest": "2026.12",
+      "tag": "us-base-2026.12",
+      "url": "https://github.com/open-medication/open-medication-catalog/releases/tag/us-base-2026.12",
+      "zip": "https://github.com/open-medication/open-medication-catalog/releases/download/us-base-2026.12/us-base-2026.12.zip",
+      "manifest": "https://github.com/open-medication/open-medication-catalog/releases/download/us-base-2026.12/manifest.json"
     }
   }
 }
